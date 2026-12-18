@@ -1,0 +1,38 @@
+{
+  "name": "aiview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "See a web page the way AI crawlers (ChatGPT, Claude, Gemini) see it",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "diff": "^9.0.0",
+    "jsdom": "^31.3.0",
+    "next": "^16.5.3",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "robots-parser": "^3.1.2",
+    "turndown": "^7.2.5"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/turndown": "^5.0.6",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
